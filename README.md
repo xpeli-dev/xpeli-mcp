@@ -97,3 +97,6 @@ codex mcp add xpeli --url https://xpeli.com/mcp --bearer-token-env-var XPELI_MCP
 - MCP Setup Guide: https://xpeli.com/guides/automate-x-video-cards-with-mcp
 - Workspace API & MCP: https://xpeli.com/integrations
 - Support: support@xpeli.com
+## Special Offer for MCP & AI Agent Users
+
+Connecting Xpeli MCP from Antigravity, Claude Code, Cursor, or Codex? Use code **`MCP25`** at [xpeli.com/?promo=MCP25](https://xpeli.com/?promo=MCP25) for **25% off your first 3 months** on **Creator** or **Pro** plans (Remote MCP Server included).
