@@ -1,5 +1,7 @@
 # Xpeli Remote MCP Server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/xpeli-dev/xpeli-mcp)
+
 Hosted **Streamable HTTP MCP Server** (`https://xpeli.com/mcp`) for [Xpeli](https://xpeli.com) — let AI agents (**Antigravity**, **Claude Code**, **Cursor**, **OpenAI Codex CLI**) inspect saved clickable organic X (Twitter) Video Website Cards and schedule zero-credit A/B caption campaigns safely with **$0 X ad spend** and zero password sharing.
 
 - **Remote Endpoint**: `https://xpeli.com/mcp`
