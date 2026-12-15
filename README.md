@@ -1,13 +1,14 @@
 # Xpeli Remote MCP Server
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/xpeli-dev/xpeli-mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/xpeli-dev-xpeli-mcp-2uvtke?v=7c0d3bf87aba709503873e0b0e210047)](https://m8ven.ai/mcp/xpeli-dev-xpeli-mcp-2uvtke?s=readme)
 
 Hosted **Streamable HTTP MCP Server** (`https://xpeli.com/mcp`) for [Xpeli](https://xpeli.com) — let AI agents (**Antigravity**, **Claude Code**, **Cursor**, **OpenAI Codex CLI**) inspect saved clickable organic X (Twitter) Video Website Cards and schedule zero-credit A/B caption campaigns safely with **$0 X ad spend** and zero password sharing.
 
 - **Remote Endpoint**: `https://xpeli.com/mcp`
 - **Transport**: Stateless Streamable HTTP (MCP protocol `2025-03-26`)
 - **Authentication**: Bearer Personal API Key (`xpl_live_...`) generated in [Xpeli Workspace -> API & MCP](https://xpeli.com/integrations)
-- **Plans**: Included on Creator ($69/mo) and Pro ($149/mo)
+- **Plans**: Included on Creator ($29/mo) and Pro ($69/mo)
 - **Full Guide**: [How to Automate Clickable X Video Cards with Xpeli MCP](https://xpeli.com/guides/automate-x-video-cards-with-mcp)
 
 ---
