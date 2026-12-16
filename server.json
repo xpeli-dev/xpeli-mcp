@@ -1,9 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.xpeli/mcp",
-  "title": "Xpeli — Clickable X Video Cards",
-  "description": "Schedule and reuse clickable organic X Video Website Cards ($0 ad spend) via Xpeli Remote MCP.",
-  "websiteUrl": "https://xpeli.com/guides/automate-x-video-cards-with-mcp",
+  "title": "Xpeli — Clickable X Video Campaigns",
+  "description": "Free X video/caption/UTM tools + Creator/Pro AI campaign planning & top-hook analytics on Xpeli.",
+  "repository": {
+    "url": "https://github.com/xpeli-dev/xpeli-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "websiteUrl": "https://xpeli.com/mcp-server",
   "icons": [
     {
       "src": "https://xpeli.com/brand/xpeli-logo-512.png",
@@ -11,11 +16,6 @@
       "sizes": ["512x512"]
     }
   ],
-  "repository": {
-    "url": "https://github.com/xpeli-dev/xpeli-mcp",
-    "source": "github"
-  },
-  "version": "1.0.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -23,16 +23,16 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Xpeli Personal API Key (Bearer token from https://xpeli.com/integrations)",
-          "value": "Bearer {api_key}",
-          "isRequired": true,
+          "description": "Optional Bearer API key (from https://xpeli.com/integrations) for Creator/Pro workspace tools; omit for 4 free public tools.",
+          "isRequired": false,
           "isSecret": true,
+          "value": "Bearer {api_key}",
           "variables": {
             "api_key": {
               "description": "Personal API Key created in Xpeli Workspace -> API & MCP (Creator or Pro plan)",
-              "placeholder": "xpl_live_...",
-              "isRequired": true,
-              "isSecret": true
+              "isRequired": false,
+              "isSecret": true,
+              "placeholder": "xpl_live_..."
             }
           }
         }
